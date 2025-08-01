@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tampilkan Gambar</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column; /* Mengubah arah flex menjadi kolom */
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #000;
+        }
+
+        #intro-text {
+            cursor: pointer;
+            font-size: 2em;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        #intro-text:hover {
+            background-color: #fffff;
+            color: #000;
+        }
+
+        #image-container {
+            display: none; /* Awalnya gambar disembunyikan */
+            text-align: center;
+        }
+
+        #my-image {
+            max-width: 90vw; /* Lebar maksimal 90% dari viewport */
+            max-height: 90vh; /* Tinggi maksimal 90% dari viewport */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px; /* Jarak antara gambar dan tulisan */
+        }
+
+        #sorry-text {
+            color: #FFFFFF; /* Warna tulisan menjadi putih */
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="intro-text">
+        <p>𝗞𝗟𝗜𝗞 𝗜𝗡𝗜 𝗕𝗘𝗡𝗧𝗔𝗥</p>
+    </div>
+
+    <div id="image-container">
+        <img id="my-image" src="https://files.catbox.moe/cb56fx.jpg" alt="Foto">
+        <p id="sorry-text">UPSSS MAAP🙏😭😭
+        💗💐💐</p>
+    </div>
+
+    <script>
+        // Mendapatkan elemen teks dan kontainer gambar
+        const introText = document.getElementById('intro-text');
+        const imageContainer = document.getElementById('image-container');
+
+        // Menambahkan event listener saat teks diklik
+        introText.addEventListener('click', function() {
+            // Sembunyikan teks "Klik untuk melihat"
+            introText.style.display = 'none';
+
+            // Tampilkan gambar
+            imageContainer.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
